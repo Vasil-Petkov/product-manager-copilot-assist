@@ -248,3 +248,11 @@ Examples:
 Copyright © 2026 Vasil Petkov. All rights reserved.
 
 This software is proprietary and confidential. Unauthorised copying, distribution, or modification is strictly prohibited.
+
+## Portability and Replit handover
+
+For the environment variable template, external hosting requirements, Replit
+service replacements, and backup checklist, see
+[`docs/REPLIT_EXIT_AND_SELF_HOSTING.md`](docs/REPLIT_EXIT_AND_SELF_HOSTING.md).
+Use the `.env.example` file as a placeholder template only; never commit real
+credentials or Production database backups.
